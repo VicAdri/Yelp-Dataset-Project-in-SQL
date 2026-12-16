@@ -56,7 +56,7 @@ ax.scatter([u[0] for u in users], [u[1] for u in users], s=40, color=vs.ACCENT,
            edgecolors="white", linewidths=1.5)
 ax.set_xlabel("Reviews written")
 ax.set_ylabel("Fans")
-ax.set_title("Writing more reviews does not bring more fans")
+ax.set_title("Review count is only weakly linked to fans")
 vs.subtitle(ax, f"Top 25 reviewers in the sample (correlation r = {r:.2f})")
 vs.save(fig, IMG / "reviews_vs_fans.png")
 print(json.dumps(m, indent=1, ensure_ascii=False))
