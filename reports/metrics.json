@@ -1,0 +1,31 @@
+{
+  "coverage_distinct_keys": {
+    "photo": 6493,
+    "tip": 3979,
+    "elite_years (users)": 2780,
+    "category": 2643,
+    "hours": 1562,
+    "attribute": 1115,
+    "checkin": 493,
+    "friend (users)": 11
+  },
+  "businesses_by_city_top10": {
+    "Las Vegas": 1561,
+    "Phoenix": 1001,
+    "Toronto": 985,
+    "Scottsdale": 497,
+    "Charlotte": 468,
+    "Pittsburgh": 353,
+    "Montréal": 337,
+    "Mesa": 304,
+    "Henderson": 274,
+    "Tempe": 261
+  },
+  "corr_reviews_fans_top25": 0.29,
+  "love_reviews": 1780,
+  "hate_reviews": 232,
+  "avg_stars_open": 3.679,
+  "avg_stars_closed": 3.52,
+  "avg_review_stars": 3.7082,
+  "avg_business_stars": 3.6549
+}
